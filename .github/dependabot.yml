@@ -9,6 +9,12 @@ updates:
       interval: "weekly"
     open-pull-requests-limit: 5
     labels: ["dependencies", "frontend"]
+    # "fix(deps)" statt "chore(deps)": release-please legt nur für Commits einen
+    # Release-PR an, die im Changelog erscheinen; "chore" ist dort ausgeblendet.
+    commit-message:
+      prefix: "fix"
+      prefix-development: "chore"
+      include: "scope"
 
   # Backend (pip)
   - package-ecosystem: "pip"
@@ -17,6 +23,12 @@ updates:
       interval: "weekly"
     open-pull-requests-limit: 5
     labels: ["dependencies", "backend"]
+    # "fix(deps)" statt "chore(deps)": release-please legt nur für Commits einen
+    # Release-PR an, die im Changelog erscheinen; "chore" ist dort ausgeblendet.
+    commit-message:
+      prefix: "fix"
+      prefix-development: "chore"
+      include: "scope"
 
   # GitHub Actions – hält Action-Versionen aktuell (idealerweise auf Commit-SHA gepinnt).
   - package-ecosystem: "github-actions"
@@ -24,6 +36,10 @@ updates:
     schedule:
       interval: "weekly"
     labels: ["dependencies", "ci"]
+    # Ändert nichts am ausgelieferten Produkt, löst also kein Release aus.
+    commit-message:
+      prefix: "ci"
+      include: "scope"
 
   # Docker-Basis-Images
   - package-ecosystem: "docker"
@@ -31,3 +47,7 @@ updates:
     schedule:
       interval: "weekly"
     labels: ["dependencies", "docker"]
+    # Das Basis-Image gehört zum ausgelieferten Produkt.
+    commit-message:
+      prefix: "fix"
+      include: "scope"
