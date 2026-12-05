@@ -15,14 +15,14 @@
     "react-router": "^8.5.3",
     "axios": "^1.21.1",
     "lucide-react": "^1.75.0",
-    "marked": "^18.3.0",
+    "marked": "^18.4.0",
     "@simplewebauthn/browser": "^14.0.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "@types/react": "^19.3.2",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "tailwindcss": "^4.3.5",
     "vite": "^8.3.5",
     "typescript": "^7.0.2"
