@@ -8,7 +8,7 @@ pydantic-settings==2.16.3
 PyJWT==2.15.1
 argon2-cffi==25.1.0
 python-multipart==0.0.33
-httpx==0.28.1
+httpx==0.29.0
 redis==8.1.0
 jinja2==3.1.6
 python-dotenv==1.2.4
