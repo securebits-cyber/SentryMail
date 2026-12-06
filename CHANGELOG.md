@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.50.1](https://github.com/securebits-cyber/SentryMail/compare/v0.50.0...v0.50.1) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** Abhängigkeits-Updates lösen wieder ein Release aus ([#339](https://github.com/securebits-cyber/SentryMail/issues/339)) ([bc3807e](https://github.com/securebits-cyber/SentryMail/commit/bc3807eb66e41d8bdf2bd892e4e48fdcba9ebab0))
+* **deps:** bump authlib from 1.9.10 to 1.9.11 in /backend ([#354](https://github.com/securebits-cyber/SentryMail/issues/354)) ([9748231](https://github.com/securebits-cyber/SentryMail/commit/9748231f3e0e123563a401dd5381cb7e07e839dd))
+* **deps:** bump axios from 1.21.1 to 1.22.0 in /frontend ([#353](https://github.com/securebits-cyber/SentryMail/issues/353)) ([4fb8542](https://github.com/securebits-cyber/SentryMail/commit/4fb854272c694ce64cd7d6851517ece41a01dc05))
+* **deps:** bump pyotp from 2.12.1 to 2.12.3 in /backend ([#350](https://github.com/securebits-cyber/SentryMail/issues/350)) ([9bdef4f](https://github.com/securebits-cyber/SentryMail/commit/9bdef4fdfe850227ac799df98b43ce720816e6dd))
+* **deps:** bump python-multipart from 0.0.33 to 0.0.34 in /backend ([#352](https://github.com/securebits-cyber/SentryMail/issues/352)) ([3eac459](https://github.com/securebits-cyber/SentryMail/commit/3eac459e6f01dcb6eb915629473ff37e671a800b))
+* **deps:** bump uvicorn from 0.54.0 to 0.55.0 in /backend ([#351](https://github.com/securebits-cyber/SentryMail/issues/351)) ([a0c7f01](https://github.com/securebits-cyber/SentryMail/commit/a0c7f01e3ac82d4a2703a1e04459716492eabcc5))
+
 ## [0.50.0](https://github.com/securebits-cyber/SentryMail/compare/v0.49.0...v0.50.0) (2026-08-26)
 
 
