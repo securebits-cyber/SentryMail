@@ -1,5 +1,5 @@
 fastapi==0.165.0
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
 sqlalchemy==2.1.9
 psycopg[binary]==3.3.9
 alembic==1.20.1
@@ -7,7 +7,7 @@ pydantic==2.14.4
 pydantic-settings==2.16.3
 PyJWT==2.15.1
 argon2-cffi==25.1.0
-python-multipart==0.0.33
+python-multipart==0.0.34
 httpx==0.29.0
 redis==8.2.0
 jinja2==3.1.6
@@ -21,7 +21,7 @@ pytest==9.2.0
 pytest-asyncio==1.5.0
 black==26.10.1
 ruff==0.17.6
-pyotp==2.12.1
+pyotp==2.12.3
 segno==1.6.6
 maxminddb==3.3.0
 # Zustelldiagnose: SPF/DKIM/DMARC der Absenderdomain nachschlagen. Reines Python,
