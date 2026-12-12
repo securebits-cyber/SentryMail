@@ -16,7 +16,7 @@
     "axios": "^1.22.0",
     "lucide-react": "^1.86.0",
     "marked": "^18.4.0",
-    "@simplewebauthn/browser": "^14.0.0"
+    "@simplewebauthn/browser": "^14.2.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
