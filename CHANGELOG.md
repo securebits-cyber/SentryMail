@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.50.2](https://github.com/securebits-cyber/SentryMail/compare/v0.50.1...v0.50.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump @simplewebauthn/browser from 14.0.0 to 14.2.0 in /frontend ([#362](https://github.com/securebits-cyber/SentryMail/issues/362)) ([624aa90](https://github.com/securebits-cyber/SentryMail/commit/624aa90527265510ec201d5d8da548d885ac392c))
+* **deps:** bump @simplewebauthn/browser in /frontend ([624aa90](https://github.com/securebits-cyber/SentryMail/commit/624aa90527265510ec201d5d8da548d885ac392c))
+* **deps:** bump black from 26.10.1 to 26.12.0 in /backend ([#363](https://github.com/securebits-cyber/SentryMail/issues/363)) ([5519f2f](https://github.com/securebits-cyber/SentryMail/commit/5519f2fb388c077f7baba7800315bb16b7d0c9ee))
+* **deps:** bump cryptography from 51.0.0 to 51.0.1 in /backend ([#356](https://github.com/securebits-cyber/SentryMail/issues/356)) ([ff0aa43](https://github.com/securebits-cyber/SentryMail/commit/ff0aa436c6527153591d8c38dc17a3addd1d4912))
+* **deps:** bump lucide-react from 1.86.0 to 1.89.0 in /frontend ([#358](https://github.com/securebits-cyber/SentryMail/issues/358)) ([abc6381](https://github.com/securebits-cyber/SentryMail/commit/abc6381d0b38d2026514ccdfc8cf8553abc2a4c6))
+* **deps:** bump marked from 18.4.0 to 18.4.1 in /frontend ([#360](https://github.com/securebits-cyber/SentryMail/issues/360)) ([5437b85](https://github.com/securebits-cyber/SentryMail/commit/5437b8591e1e83164163deda1c63a5c4be15ff99))
+* **deps:** bump pydantic-settings from 2.16.3 to 2.16.4 in /backend ([#357](https://github.com/securebits-cyber/SentryMail/issues/357)) ([7c0f36f](https://github.com/securebits-cyber/SentryMail/commit/7c0f36fcfeebda3173ac697604eda5ce04b3b554))
+* **deps:** bump pyotp from 2.12.3 to 2.12.4 in /backend ([#361](https://github.com/securebits-cyber/SentryMail/issues/361)) ([a949dd5](https://github.com/securebits-cyber/SentryMail/commit/a949dd56c6028c9dbb77d7f351e9de1b712bbb4f))
+* **deps:** bump sqlalchemy from 2.1.9 to 2.1.10 in /backend ([#359](https://github.com/securebits-cyber/SentryMail/issues/359)) ([20f5d35](https://github.com/securebits-cyber/SentryMail/commit/20f5d3579e63220cad22cb60eb9ea5b1dc229701))
+
 ## [0.50.1](https://github.com/securebits-cyber/SentryMail/compare/v0.50.0...v0.50.1) (2026-12-06)
 
 
