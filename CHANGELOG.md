@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.50.3](https://github.com/securebits-cyber/SentryMail/compare/v0.50.2...v0.50.3) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** bump fastapi from 0.165.0 to 0.168.1 in /backend ([#369](https://github.com/securebits-cyber/SentryMail/issues/369)) ([0ebfea5](https://github.com/securebits-cyber/SentryMail/commit/0ebfea5f52d3d2b2721dffc44a2294fa2ea77795))
+* **deps:** bump lucide-react from 1.89.0 to 1.93.0 in /frontend ([#373](https://github.com/securebits-cyber/SentryMail/issues/373)) ([f1be398](https://github.com/securebits-cyber/SentryMail/commit/f1be3987b3cd31c0f51f9f6679a34b2253658f26))
+* **deps:** bump marked from 18.4.1 to 18.4.2 in /frontend ([#366](https://github.com/securebits-cyber/SentryMail/issues/366)) ([345fc5e](https://github.com/securebits-cyber/SentryMail/commit/345fc5eaa58b7189455f2a667d3a5b847bb2e016))
+* **deps:** bump pyotp from 2.12.4 to 2.12.5 in /backend ([#372](https://github.com/securebits-cyber/SentryMail/issues/372)) ([59f5445](https://github.com/securebits-cyber/SentryMail/commit/59f544555439b9432dffa0609f1702a20cb2c2bf))
+* **deps:** bump react-router from 8.5.3 to 8.5.4 in /frontend ([#368](https://github.com/securebits-cyber/SentryMail/issues/368)) ([42be0e3](https://github.com/securebits-cyber/SentryMail/commit/42be0e3a63fa4f4b24d9743942b705e7f627d08b))
+* **deps:** bump redis from 8.2.0 to 8.2.1 in /backend ([#370](https://github.com/securebits-cyber/SentryMail/issues/370)) ([c606bf3](https://github.com/securebits-cyber/SentryMail/commit/c606bf335c6bd95c6243b6451e4f8f29aeb1ca47))
+* **deps:** bump ruff from 0.17.6 to 0.17.7 in /backend ([#374](https://github.com/securebits-cyber/SentryMail/issues/374)) ([e7db3e3](https://github.com/securebits-cyber/SentryMail/commit/e7db3e3591357db6b1c105eba1362321efa6551c))
+* **deps:** bump uvicorn from 0.55.0 to 0.58.0 in /backend ([#367](https://github.com/securebits-cyber/SentryMail/issues/367)) ([56cd3f9](https://github.com/securebits-cyber/SentryMail/commit/56cd3f90fc4a719ac048794d266492cde41171c5))
+
 ## [0.50.2](https://github.com/securebits-cyber/SentryMail/compare/v0.50.1...v0.50.2) (2026-12-14)
 
 
