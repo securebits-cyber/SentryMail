@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.50.4](https://github.com/securebits-cyber/SentryMail/compare/v0.50.3...v0.50.4) (2026-12-20)
+
+
+### Bug Fixes
+
+* **i18n:** deutsche Texte ohne Gendern / German texts in the generic form ([44d1c05](https://github.com/securebits-cyber/SentryMail/commit/44d1c0548d38db4fae1e47bc20e1b2a4eeed29ab))
+* Textkorrektur / text correction ([#377](https://github.com/securebits-cyber/SentryMail/issues/377)) ([44d1c05](https://github.com/securebits-cyber/SentryMail/commit/44d1c0548d38db4fae1e47bc20e1b2a4eeed29ab))
+
 ## [0.50.3](https://github.com/securebits-cyber/SentryMail/compare/v0.50.2...v0.50.3) (2026-12-19)
 
 
