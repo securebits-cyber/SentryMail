@@ -1485,7 +1485,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     'lms.scorm.remove': 'SCORM entfernen',
     'lms.scorm.uploadHint': 'ZIP-Archiv mit imsmanifest.xml (SCORM 1.2). Ein Modul ist entweder ein Video oder ein SCORM-Paket.',
     'lms.scorm.present': 'SCORM: {title}',
-    'lms.scorm.confirmRemove': 'SCORM-Paket dieses Moduls entfernen? Der Bearbeitungsstand der Teilnehmenden bleibt erhalten.',
+    'lms.scorm.confirmRemove': 'SCORM-Paket dieses Moduls entfernen? Der Bearbeitungsstand der Teilnehmer bleibt erhalten.',
     'lms.scorm.status': 'Vom Kurs gemeldet: {status}',
     'lms.scorm.status.not attempted': 'nicht begonnen',
     'lms.scorm.status.incomplete': 'begonnen',
