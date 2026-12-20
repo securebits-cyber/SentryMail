@@ -1,7 +1,11 @@
+# restart: unless-stopped gilt fuer jeden Dienst: Ohne diese Angabe bleibt ein
+# Container nach einem Absturz, Speichermangel oder Neustart des Servers liegen.
+# Was mit "docker compose stop" angehalten wurde, bleibt angehalten.
 services:
   postgres:
     image: postgres:18-alpine
     container_name: sentrymail-db
+    restart: unless-stopped
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-phishaware}
       POSTGRES_USER: ${POSTGRES_USER:-phishaware}
@@ -19,6 +23,7 @@ services:
   redis:
     image: redis:8-alpine
     container_name: sentrymail-cache
+    restart: unless-stopped
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
       interval: 10s
@@ -64,6 +69,7 @@ services:
       context: ./backend
       dockerfile: Dockerfile
     container_name: sentrymail-api
+    restart: unless-stopped
     env_file:
       - .env
     depends_on:
@@ -92,6 +98,7 @@ services:
         VITE_WIKI_URL: ${VITE_WIKI_URL:-}
         VITE_SUPPORT_EMAIL: ${VITE_SUPPORT_EMAIL:-}
     container_name: sentrymail-web
+    restart: unless-stopped
     depends_on:
       - backend
     networks:
@@ -100,6 +107,7 @@ services:
   caddy:
     image: caddy:2-alpine
     container_name: sentrymail-proxy
+    restart: unless-stopped
     # FRONTEND_BIND_ADDRESS begrenzt, auf welcher Netzwerkschnittstelle das
     # Dashboard ueberhaupt antwortet. Ohne Angabe hoert es auf allen - bei einer
     # Maschine mit oeffentlicher IP heisst das: offen im Internet.
