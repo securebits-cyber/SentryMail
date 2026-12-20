@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.50.5](https://github.com/securebits-cyber/SentryMail/compare/v0.50.4...v0.50.5) (2026-12-20)
+
+
+### Bug Fixes
+
+* **compose:** Container starten nach einem Ausfall wieder / Containers restart after a failure ([#379](https://github.com/securebits-cyber/SentryMail/issues/379)) ([afc3192](https://github.com/securebits-cyber/SentryMail/commit/afc3192a88b491bd309b6bac1dcbb86ba1ecace9))
+
 ## [0.50.4](https://github.com/securebits-cyber/SentryMail/compare/v0.50.3...v0.50.4) (2026-12-20)
 
 
