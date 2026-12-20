@@ -87,7 +87,7 @@ export default function TrainingsNativePage() {
       })
     } catch (err) {
       // 404 heißt hier zweierlei: Schalter aus oder Zuweisung nicht die eigene.
-      // Beides ist für die lernende Person dasselbe — nichts anzuzeigen.
+      // Beides ist für den Teilnehmer dasselbe — nichts anzuzeigen.
       if ((err as { response?: { status?: number } })?.response?.status === 404) {
         setUnavailable(true)
         return
