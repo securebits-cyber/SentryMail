@@ -165,12 +165,24 @@ if yesno 'Jetzt "docker compose up -d --build" ausfuehren?' 'Run "docker compose
   # Praefix "sentrymail-" statt "humanshield-"; compose ordnet Container ueber
   # Projekt- und Service-Label zu, erstellt sie also regulaer neu. Die Volumes
   # heissen unveraendert (postgres_data, backend_data, ...) und bleiben damit
-  # samt Daten erhalten - allein das alte Netz bleibt ungenutzt zurueck.
-  ALT_NETZ="$(docker network ls --format '{{.Name}}' 2>/dev/null | grep -E '_humanshield$' || true)"
+  # samt Daten erhalten - allein das alte Netz bleibt zurueck.
+  #
+  # Nur das Netz des eigenen Compose-Projekts betrachten: Andere Stacks auf
+  # demselben Host (etwa ein Dev-Stack) koennen ein gleichnamiges Netz nutzen.
+  PROJEKT="$(cd "$SCRIPT_DIR" && docker compose config 2>/dev/null | sed -n 's/^name: *//p' | head -n1 || true)"
   ( cd "$SCRIPT_DIR" && docker compose up -d --build )
-  if [ -n "$ALT_NETZ" ]; then
-    printf '   %s!%s %s\n' "$YELLOW" "$RESET" "$(msg "Die Container heissen jetzt sentrymail-*. Das alte Netz $ALT_NETZ wird nicht mehr benutzt und kann entfernt werden:" "Containers are now named sentrymail-*. The old network $ALT_NETZ is unused and can be removed:")"
-    printf '     %sdocker network rm %s%s\n' "$BOLD" "$ALT_NETZ" "$RESET"
+  ALT_NETZ="${PROJEKT}_humanshield"
+  if [ -n "$PROJEKT" ] && docker network inspect "$ALT_NETZ" >/dev/null 2>&1; then
+    # Auch gestoppte Container zaehlen: Ohne ihr Netz starten sie nicht mehr.
+    if ! NUTZER="$(docker ps -a --filter "network=$ALT_NETZ" --format '{{.Names}}' 2>/dev/null)"; then
+      :  # Nutzung unbekannt: nichts zum Loeschen empfehlen / usage unknown: recommend nothing
+    elif [ -n "$NUTZER" ]; then
+      NUTZER="$(printf '%s' "$NUTZER" | tr '\n' ' ')"
+      printf '   %s!%s %s\n' "$YELLOW" "$RESET" "$(msg "Das alte Netz $ALT_NETZ wird noch benutzt, bitte nicht entfernen. Container: $NUTZER" "The old network $ALT_NETZ is still in use, please do not remove it. Containers: $NUTZER")"
+    else
+      printf '   %s!%s %s\n' "$YELLOW" "$RESET" "$(msg "Die Container heissen jetzt sentrymail-*. Das alte Netz $ALT_NETZ wird nicht mehr benutzt und kann entfernt werden:" "Containers are now named sentrymail-*. The old network $ALT_NETZ is unused and can be removed:")"
+      printf '     %sdocker network rm %s%s\n' "$BOLD" "$ALT_NETZ" "$RESET"
+    fi
   fi
 else
   printf '   %s\n' "$(msg 'Uebersprungen. Spaeter:' 'Skipped. Later:')"
